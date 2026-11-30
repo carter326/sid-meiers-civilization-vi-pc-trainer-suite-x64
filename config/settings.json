@@ -1,0 +1,14 @@
+{
+  "trainer": "Sid Meier\u2019s Civilization VI",
+  "version": "v1.4.2",
+  "buildId": "33a4a381",
+  "platform": "Steam / Epic / Windows x64",
+  "autoBackupSaves": true,
+  "hotkeys": {
+    "NUMPAD1": "Toggle Unlimited Health",
+    "NUMPAD2": "Toggle Stamina / Energy",
+    "NUMPAD3": "Inventory / Currency Multiplier (2x)",
+    "NUMPAD4": "Instant Cooldowns",
+    "INSERT": "Toggle Overlay UI"
+  }
+}
